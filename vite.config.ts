@@ -1,3 +1,4 @@
+
 import { defineConfig } from "vite";
 
 export default defineConfig({
@@ -5,5 +6,9 @@ export default defineConfig({
     alias: {
       $: "/src",
     },
+  },
+
+  build: {
+    target: "es2022",
   },
 });
